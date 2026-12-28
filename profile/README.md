@@ -12,6 +12,7 @@ Deterministic compliance oracles, financial & market data APIs, freestanding 0-i
 
 ## Zero-Dependency GitHub Actions (Node 24 + 0-Import Wasm64)
 
+- **[NeuramanceHQ/openapi-security-ci-gate](https://github.com/NeuramanceHQ/openapi-security-ci-gate)** (`v1`) — Zero-dep OpenAPI 3.x & Swagger 2.0 OWASP API security linter + SARIF 2.1.0 CI gate backed by a freestanding 0-import `idris-llvm` Wasm64 kernel.
 - **[NeuramanceHQ/mcp-agent-security-audit](https://github.com/NeuramanceHQ/mcp-agent-security-audit)** — Audits MCP manifests & agent instruction files (`mcp.json`, `AGENTS.md`, `CLAUDE.md`, `SKILL.md`) for tool poisoning, hidden Unicode, secret leaks, unsafe commands & schema token bloat (SARIF 2.1.0).
 - **[NeuramanceHQ/sbom-cve-policy-action](https://github.com/NeuramanceHQ/sbom-cve-policy-action)** — CycloneDX/SPDX SBOM, OSV CVE & SPDX license CI policy gate powered by a formally verified Wasm64 kernel (SARIF 2.1.0).
 - **[NeuramanceHQ/ada-wcag-pdf-ci-gate](https://github.com/NeuramanceHQ/ada-wcag-pdf-ci-gate)** — ADA Title II PDF/UA (ISO 14289-1) & WCAG 2.2 CI accessibility gate powered by a formally verified Wasm64 kernel (SARIF 2.1.0).
@@ -46,7 +47,7 @@ Deterministic compliance oracles, financial & market data APIs, freestanding 0-i
 - **[accesstag.neuramance.com](https://accesstag.neuramance.com)** — ADA Title II PDF/UA & WCAG 2.2 remediation & audit API/MCP.
 - **[filingpulse.neuramance.com](https://filingpulse.neuramance.com)** — Live SEC EDGAR, Inline-XBRL & FINRA short-volume terminal & MCP.
 - **[insidertape.neuramance.com](https://insidertape.neuramance.com)** — Live SEC Form 4 cluster buys & 13D/13G filings terminal & MCP.
-- **[edgetape.neuramance.com](https://edgetape.neuramance.com)** — Live Kalshi & Polymarket catalyst & spread terminal & MCP.
+- **[edgetape.neuramance.com](https://edgetape.neuramance.com)** — Live Kalshi & Polymarket catalyst terminal, `/api/structural` read-only yield & arb rails (Dual-DCM LIP, US CFTC Coinbase CDE perps carry, 1c tick-floor certainty bonds, Tier-1 DeFi NAV frontier), 4 live 0-import Wasm64 kernels (`/.well-known/kernels/*.wasm`), & 5-tool remote MCP.
 - **[directats.neuramance.com](https://directats.neuramance.com)** — Direct-hire career-site tech jobs feed & MCP.
 - **[taxpacket.neuramance.com](https://taxpacket.neuramance.com)** · **[erate.neuramance.com](https://erate.neuramance.com)** · **[buildoutpulse.neuramance.com](https://buildoutpulse.neuramance.com)**
 - **[Whop Storefront (50% Recurring Affiliate Program)](https://whop.com/neuramance/)**
