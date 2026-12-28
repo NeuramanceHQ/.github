@@ -2,10 +2,11 @@
 
 Deterministic compliance oracles, financial & market data APIs, freestanding 0-import Wasm64 formal policy kernels (`idris-llvm`), Prime Intellect RLVR environments, zero-dependency CI gates, editor/browser/Obsidian plugins, and pay-per-event Apify Store APIs backed by live public government and direct-source feeds.
 
-## Prime Intellect RLVR Environments (7 Live · 0-Import `idris-llvm` Wasm64 Oracles)
+## Prime Intellect RLVR Environments (8 Live · 0-Import `idris-llvm` Wasm64 Oracles)
 
 | Environment | Version | Domain & Formal Kernel |
 |---|---|---|
+| **[neuramance/rust2idris-hashchain-ledger-verifier](https://app.primeintellect.ai/dashboard/environments/neuramance/rust2idris-hashchain-ledger-verifier)** | `0.1.0` | Real SHA-256 hash-chain, DSSE PAE & exact-cent double-entry ledger proofs (`hashchain_kernel.wasm`) |
 | **[neuramance/idris-accounting-conservation-verifier](https://app.primeintellect.ai/dashboard/environments/neuramance/idris-accounting-conservation-verifier)** | `0.1.0` | Exact-cent multi-leg equity & options accounting conservation proofs (`accounting_kernel.wasm`) |
 | **[neuramance/idris-stripe-entitlement-verifier](https://app.primeintellect.ai/dashboard/environments/neuramance/idris-stripe-entitlement-verifier)** | `0.1.0` | Fail-closed Stripe webhook admission, revocation & entitlement policy (`entitlement_kernel.wasm`) |
 | **[neuramance/sec-xbrl-verifier](https://app.primeintellect.ai/dashboard/environments/neuramance/sec-xbrl-verifier)** | `0.3.0` | Exact-cent SEC Inline-XBRL GAAP balance-sheet & accounting verification (`xbrl_kernel.wasm`) |
@@ -22,8 +23,9 @@ Deterministic compliance oracles, financial & market data APIs, freestanding 0-i
 - **[Career-Site Direct ATS Jobs API (5 ATS Boards, $1/1k)](https://apify.com/neuramance/us-county-property-tax-assessor-api)** — Direct career-site job postings across 114+ Greenhouse, Lever, Ashby, SmartRecruiters & Workable boards (`$0.001/job`).
 - **[Shopify & WooCommerce Catalog, Pricing & Store Lead Scraper](https://apify.com/neuramance/filingpulse-sec-finra)** — Zero-browser storefront catalog, variant pricing, inventory & contact lead extraction (`$0.50/1k` products).
 
-## Zero-Dependency GitHub Actions (10 Actions · Node 24 + 0-Import Wasm64)
+## Zero-Dependency GitHub Actions (11 Actions · Node 24 + 0-Import Wasm64)
 
+- **[NeuramanceHQ/eu-ai-act-annex4-ci-gate](https://github.com/NeuramanceHQ/eu-ai-act-annex4-ci-gate)** (`v1`) — Zero-dep EU AI Act (Regulation (EU) 2024/1689) Art. 5 prohibited-use, Annex IV tech-doc, Art. 12/14/50/53 & zero-echo biometric/PII CI gate backed by a 0-import `idris-llvm` Wasm64 kernel (SARIF 2.1.0).
 - **[NeuramanceHQ/eu-cra-vuln-sbom-ci-gate](https://github.com/NeuramanceHQ/eu-cra-vuln-sbom-ci-gate)** (`v1`) — Zero-dep EU Cyber Resilience Act (Regulation (EU) 2024/2847) Art. 14 24h/72h/14d reporting SLA, SBOM/VEX & KEV release gate backed by a 0-import `idris-llvm` Wasm64 kernel (SARIF 2.1.0).
 - **[NeuramanceHQ/osha-ita-300a-pii-ci-gate](https://github.com/NeuramanceHQ/osha-ita-300a-pii-ci-gate)** (`v1`) — Zero-dep OSHA ITA Form 300A/300/301 CSV schema, 29 CFR 1904.41 threshold & zero-egress PII leak CI gate backed by a 0-import `idris-llvm` Wasm64 kernel (SARIF 2.1.0).
 - **[NeuramanceHQ/cms-0057-f-fhir-ci-gate](https://github.com/NeuramanceHQ/cms-0057-f-fhir-ci-gate)** (`v1`) — Zero-dep CMS-0057-F FHIR R4 & Da Vinci Prior Auth CI compliance gate (4 mandatory payer APIs, 72h/7d SLA proofs, PHI-safe zero egress) backed by a 0-import `idris-llvm` Wasm64 kernel (SARIF 2.1.0).
@@ -35,8 +37,9 @@ Deterministic compliance oracles, financial & market data APIs, freestanding 0-i
 - **[NeuramanceHQ/ada-wcag-pdf-ci-gate](https://github.com/NeuramanceHQ/ada-wcag-pdf-ci-gate)** — ADA Title II PDF/UA (ISO 14289-1) & WCAG 2.2 CI accessibility gate powered by a formally verified Wasm64 kernel (SARIF 2.1.0).
 - **[NeuramanceHQ/accesstag-ada-pdf-action](https://github.com/NeuramanceHQ/accesstag-ada-pdf-action)** — GitHub Marketplace Action for automated ADA Title II PDF accessibility scanning ([Marketplace](https://github.com/marketplace/actions/accesstag-ada-title-ii-pdf-ua-scanner)).
 
-## Zero-Login VS Code / OpenVSX Extensions (9 `.vsix` Releases)
+## Zero-Login VS Code / OpenVSX Extensions (10 `.vsix` Releases)
 
+- **[NeuramanceHQ/vscode-eu-cra-sbom-auditor](https://github.com/NeuramanceHQ/vscode-eu-cra-sbom-auditor)** (`v1.0.0`) — Zero-login local EU CRA Art. 14 vulnerability SLA, CycloneDX/SPDX SBOM, OpenVEX/CSAF & KEV auditor (`CRA001`–`CRA008`) powered by a 0-import `idris-llvm` Wasm64 kernel.
 - **[NeuramanceHQ/vscode-cms-0057-fhir-auditor](https://github.com/NeuramanceHQ/vscode-cms-0057-fhir-auditor)** (`v1.0.0`) — Zero-login local CMS-0057-F FHIR R4 CapabilityStatement, Da Vinci PAS & 72h/7d SLA CSV validator (`CMS001`–`CMS008`) with zero PHI egress, powered by a 0-import `idris-llvm` Wasm64 kernel.
 - **[NeuramanceHQ/vscode-irs-iris-1099-auditor](https://github.com/NeuramanceHQ/vscode-irs-iris-1099-auditor)** (`v1.0.0`) — Zero-login local IRS IRIS 1099 CSV / Pub 5718 XML / retired FIRE validator (`IRIS001`–`IRIS008`) with zero SSN/EIN egress, powered by a 0-import `idris-llvm` Wasm64 kernel.
 - **[NeuramanceHQ/vscode-stripe-webhook-auditor](https://github.com/NeuramanceHQ/vscode-stripe-webhook-auditor)** (`v1.0.0`) — Zero-login local Stripe webhook security (`SWG001`–`SWG008`) & formal entitlement auditor powered by a 0-import `idris-llvm` Wasm64 kernel with SARIF 2.1.0 & SHA-256 receipts.
