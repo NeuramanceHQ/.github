@@ -20,7 +20,7 @@ Deterministic compliance oracles, financial & market data APIs, freestanding 0-i
 ## Zero-Login VS Code / OpenVSX Extensions (`.vsix` Releases)
 
 - **[NeuramanceHQ/vscode-local-api-mcp](https://github.com/NeuramanceHQ/vscode-local-api-mcp)** — Zero-login local-first `.http`/`.rest` API & Streamable-HTTP MCP client with Thunder Client / Postman v2.1 import and redacted SHA-256 receipts.
-| **[OpenAPI & MCP Security Guard](https://github.com/NeuramanceHQ/vscode-openapi-mcp-guard)** (`v1.0.0` `.vsix`) | `3.22M` weak OpenAPI/Security installs (`2.98★–3.78★`) | `0`-import `idris-llvm` Wasm64 (`mcp_sec_kernel.wasm`), SARIF 2.1.0, live endpoint preview | [verify.neuramance.com](https://verify.neuramance.com) |
+- **[NeuramanceHQ/vscode-openapi-mcp-guard](https://github.com/NeuramanceHQ/vscode-openapi-mcp-guard)** — Zero-login local OpenAPI 3.x/Swagger 2.0 & MCP security guard with 0-import `idris-llvm` Wasm64 formal verdict kernel, SARIF 2.1.0 export, and live endpoint preview.
 - **[NeuramanceHQ/vscode-parquet-csv-viewer](https://github.com/NeuramanceHQ/vscode-parquet-csv-viewer)** — Zero-login, zero-nag local Apache Parquet, CSV, TSV, JSONL & XLSX viewer with expression filtering, column stats & 1-click export.
 - **[NeuramanceHQ/vscode-sbom-guard](https://github.com/NeuramanceHQ/vscode-sbom-guard)** — Zero-login local inline OSV CVE squiggles, CycloneDX 1.5 SBOM export & SPDX license guard powered by a 0-import Wasm64 kernel.
 - **[NeuramanceHQ/vscode-neuramance-verify](https://github.com/NeuramanceHQ/vscode-neuramance-verify)** — Local federal compliance verification (OFAC/BIS, HHS OIG LEIE/NPI, SEC XBRL, openFDA, CFR) inside VS Code.
