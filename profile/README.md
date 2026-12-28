@@ -21,6 +21,7 @@ Deterministic compliance oracles, financial & market data APIs, freestanding 0-i
 
 - **[NeuramanceHQ/vscode-local-api-mcp](https://github.com/NeuramanceHQ/vscode-local-api-mcp)** — Zero-login local-first `.http`/`.rest` API & Streamable-HTTP MCP client with Thunder Client / Postman v2.1 import and redacted SHA-256 receipts.
 - **[NeuramanceHQ/vscode-openapi-mcp-guard](https://github.com/NeuramanceHQ/vscode-openapi-mcp-guard)** — Zero-login local OpenAPI 3.x/Swagger 2.0 & MCP security guard with 0-import `idris-llvm` Wasm64 formal verdict kernel, SARIF 2.1.0 export, and live endpoint preview.
+- **[NeuramanceHQ/vscode-mermaid-studio](https://github.com/NeuramanceHQ/vscode-mermaid-studio)** — Zero-dependency offline Mermaid diagram studio for VS Code / Cursor with live SVG preview, syntax diagnostics, and deterministic SVG/HTML export.
 - **[NeuramanceHQ/vscode-parquet-csv-viewer](https://github.com/NeuramanceHQ/vscode-parquet-csv-viewer)** — Zero-login, zero-nag local Apache Parquet, CSV, TSV, JSONL & XLSX viewer with expression filtering, column stats & 1-click export.
 - **[NeuramanceHQ/vscode-sbom-guard](https://github.com/NeuramanceHQ/vscode-sbom-guard)** — Zero-login local inline OSV CVE squiggles, CycloneDX 1.5 SBOM export & SPDX license guard powered by a 0-import Wasm64 kernel.
 - **[NeuramanceHQ/vscode-neuramance-verify](https://github.com/NeuramanceHQ/vscode-neuramance-verify)** — Local federal compliance verification (OFAC/BIS, HHS OIG LEIE/NPI, SEC XBRL, openFDA, CFR) inside VS Code.
