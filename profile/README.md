@@ -30,6 +30,7 @@ Deterministic compliance oracles, financial & market data APIs, freestanding 0-i
 | Extension | Target | Formal Kernel | Funnel |
 |---|---|---|---|
 | **[AccessTag — Local ADA PDF & WCAG 2.2 Auditor](https://github.com/NeuramanceHQ/chrome-accesstag-auditor)** (`v1.0.0` `.zip`) | 100% local WCAG 2.2 AA page audit + ISO 14289-1 (PDF/UA) ADA Title II PDF inspector | `0`-import `idris-llvm` Wasm64 (`accesstag_kernel.wasm`) | [accesstag.neuramance.com](https://accesstag.neuramance.com) |
+| **[Local OpenAPI & MCP Security Inspector](https://github.com/NeuramanceHQ/chrome-mcp-openapi-inspector)** (`v1.0.0` `.zip`) | 100% local zero-login OpenAPI 3.x / Swagger 2.0 & MCP security auditor + live `tools/list` probe (attacks Postman Interceptor `2.7★`) | `0`-import `idris-llvm` Wasm64 (`mcp_sec_kernel.wasm`) | [verify.neuramance.com](https://verify.neuramance.com) |
 
 ## Live REST APIs, Remote MCP Servers & Whop Storefront
 
