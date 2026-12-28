@@ -22,8 +22,10 @@ Deterministic compliance oracles, financial & market data APIs, freestanding 0-i
 - **[Career-Site Direct ATS Jobs API (5 ATS Boards, $1/1k)](https://apify.com/neuramance/us-county-property-tax-assessor-api)** — Direct career-site job postings across 114+ Greenhouse, Lever, Ashby, SmartRecruiters & Workable boards (`$0.001/job`).
 - **[Shopify & WooCommerce Catalog, Pricing & Store Lead Scraper](https://apify.com/neuramance/filingpulse-sec-finra)** — Zero-browser storefront catalog, variant pricing, inventory & contact lead extraction (`$0.50/1k` products).
 
-## Zero-Dependency GitHub Actions (8 Actions · Node 24 + 0-Import Wasm64)
+## Zero-Dependency GitHub Actions (10 Actions · Node 24 + 0-Import Wasm64)
 
+- **[NeuramanceHQ/eu-cra-vuln-sbom-ci-gate](https://github.com/NeuramanceHQ/eu-cra-vuln-sbom-ci-gate)** (`v1`) — Zero-dep EU Cyber Resilience Act (Regulation (EU) 2024/2847) Art. 14 24h/72h/14d reporting SLA, SBOM/VEX & KEV release gate backed by a 0-import `idris-llvm` Wasm64 kernel (SARIF 2.1.0).
+- **[NeuramanceHQ/osha-ita-300a-pii-ci-gate](https://github.com/NeuramanceHQ/osha-ita-300a-pii-ci-gate)** (`v1`) — Zero-dep OSHA ITA Form 300A/300/301 CSV schema, 29 CFR 1904.41 threshold & zero-egress PII leak CI gate backed by a 0-import `idris-llvm` Wasm64 kernel (SARIF 2.1.0).
 - **[NeuramanceHQ/cms-0057-f-fhir-ci-gate](https://github.com/NeuramanceHQ/cms-0057-f-fhir-ci-gate)** (`v1`) — Zero-dep CMS-0057-F FHIR R4 & Da Vinci Prior Auth CI compliance gate (4 mandatory payer APIs, 72h/7d SLA proofs, PHI-safe zero egress) backed by a 0-import `idris-llvm` Wasm64 kernel (SARIF 2.1.0).
 - **[NeuramanceHQ/irs-iris-1099-ci-gate](https://github.com/NeuramanceHQ/irs-iris-1099-ci-gate)** (`v1`) — Zero-dep IRS IRIS 1099 CSV & Pub 5718 XML compliance CI gate (retired FIRE detection, exact-cent `IRC §3406` / `§6721`, zero SSN/EIN egress) backed by a 0-import `idris-llvm` Wasm64 kernel (SARIF 2.1.0).
 - **[NeuramanceHQ/stripe-webhook-security-ci-gate](https://github.com/NeuramanceHQ/stripe-webhook-security-ci-gate)** (`v1`) — Zero-dep Stripe webhook security & billing-entitlement CI gate backed by a 0-import `idris-llvm` Wasm64 kernel (SARIF 2.1.0).
@@ -33,8 +35,9 @@ Deterministic compliance oracles, financial & market data APIs, freestanding 0-i
 - **[NeuramanceHQ/ada-wcag-pdf-ci-gate](https://github.com/NeuramanceHQ/ada-wcag-pdf-ci-gate)** — ADA Title II PDF/UA (ISO 14289-1) & WCAG 2.2 CI accessibility gate powered by a formally verified Wasm64 kernel (SARIF 2.1.0).
 - **[NeuramanceHQ/accesstag-ada-pdf-action](https://github.com/NeuramanceHQ/accesstag-ada-pdf-action)** — GitHub Marketplace Action for automated ADA Title II PDF accessibility scanning ([Marketplace](https://github.com/marketplace/actions/accesstag-ada-title-ii-pdf-ua-scanner)).
 
-## Zero-Login VS Code / OpenVSX Extensions (8 `.vsix` Releases)
+## Zero-Login VS Code / OpenVSX Extensions (9 `.vsix` Releases)
 
+- **[NeuramanceHQ/vscode-cms-0057-fhir-auditor](https://github.com/NeuramanceHQ/vscode-cms-0057-fhir-auditor)** (`v1.0.0`) — Zero-login local CMS-0057-F FHIR R4 CapabilityStatement, Da Vinci PAS & 72h/7d SLA CSV validator (`CMS001`–`CMS008`) with zero PHI egress, powered by a 0-import `idris-llvm` Wasm64 kernel.
 - **[NeuramanceHQ/vscode-irs-iris-1099-auditor](https://github.com/NeuramanceHQ/vscode-irs-iris-1099-auditor)** (`v1.0.0`) — Zero-login local IRS IRIS 1099 CSV / Pub 5718 XML / retired FIRE validator (`IRIS001`–`IRIS008`) with zero SSN/EIN egress, powered by a 0-import `idris-llvm` Wasm64 kernel.
 - **[NeuramanceHQ/vscode-stripe-webhook-auditor](https://github.com/NeuramanceHQ/vscode-stripe-webhook-auditor)** (`v1.0.0`) — Zero-login local Stripe webhook security (`SWG001`–`SWG008`) & formal entitlement auditor powered by a 0-import `idris-llvm` Wasm64 kernel with SARIF 2.1.0 & SHA-256 receipts.
 - **[NeuramanceHQ/vscode-local-api-mcp](https://github.com/NeuramanceHQ/vscode-local-api-mcp)** — Zero-login local-first `.http`/`.rest` API & Streamable-HTTP MCP client with Thunder Client / Postman v2.1 import and redacted SHA-256 receipts.
