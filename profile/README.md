@@ -24,6 +24,12 @@ Deterministic compliance oracles, financial & market data APIs, freestanding 0-i
 - **[NeuramanceHQ/vscode-sbom-guard](https://github.com/NeuramanceHQ/vscode-sbom-guard)** — Zero-login local inline OSV CVE squiggles, CycloneDX 1.5 SBOM export & SPDX license guard powered by a 0-import Wasm64 kernel.
 - **[NeuramanceHQ/vscode-neuramance-verify](https://github.com/NeuramanceHQ/vscode-neuramance-verify)** — Local federal compliance verification (OFAC/BIS, HHS OIG LEIE/NPI, SEC XBRL, openFDA, CFR) inside VS Code.
 
+## Browser Extensions (Chrome MV3 — Zero Login, Zero Uploads)
+
+| Extension | Target | Formal Kernel | Funnel |
+|---|---|---|---|
+| **[AccessTag — Local ADA PDF & WCAG 2.2 Auditor](https://github.com/NeuramanceHQ/chrome-accesstag-auditor)** (`v1.0.0` `.zip`) | 100% local WCAG 2.2 AA page audit + ISO 14289-1 (PDF/UA) ADA Title II PDF inspector | `0`-import `idris-llvm` Wasm64 (`accesstag_kernel.wasm`) | [accesstag.neuramance.com](https://accesstag.neuramance.com) |
+
 ## Live REST APIs, Remote MCP Servers & Whop Storefront
 
 - **[verify.neuramance.com](https://verify.neuramance.com)** — 5 US federal compliance oracles with canonical SHA-256 receipts (`NeuramanceHQ/neuramance-verify-cli` local stdio MCP + CLI).
