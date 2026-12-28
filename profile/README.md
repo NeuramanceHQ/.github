@@ -47,10 +47,11 @@ Deterministic compliance oracles, financial & market data APIs, freestanding 0-i
 - **[NeuramanceHQ/vscode-sbom-guard](https://github.com/NeuramanceHQ/vscode-sbom-guard)** — Zero-login local inline OSV CVE squiggles, CycloneDX 1.5 SBOM export & SPDX license guard powered by a 0-import Wasm64 kernel.
 - **[NeuramanceHQ/vscode-neuramance-verify](https://github.com/NeuramanceHQ/vscode-neuramance-verify)** — Local federal compliance verification (OFAC/BIS, HHS OIG LEIE/NPI, SEC XBRL, openFDA, CFR) inside VS Code.
 
-## Browser Extensions (4 Chrome MV3 Releases — Zero Login, Zero Uploads)
+## Browser Extensions (5 Chrome MV3 Releases — Zero Login, Zero Uploads)
 
 | Extension | Target | Formal Kernel | Funnel |
 |---|---|---|---|
+| **[CMS-0057-F FHIR R4 & Prior Auth Inspector](https://github.com/NeuramanceHQ/chrome-cms-0057-fhir-inspector)** (`v1.0.0` `.zip`) | 100% local FHIR R4 `/metadata`, Da Vinci PAS & 72h/7d SLA CSV auditor (`CMS001`–`CMS007`) with zero PHI egress | `0`-import `idris-llvm` Wasm64 (`cms0057_kernel.wasm`) | [verify.neuramance.com](https://verify.neuramance.com) |
 | **[Stripe Webhook & Entitlement Inspector](https://github.com/NeuramanceHQ/chrome-stripe-webhook-inspector)** (`v1.0.0` `.zip`) | 100% local `SWG001`–`SWG008` handler auditor, Stripe event JSON formal evaluator & WebCrypto HMAC verifier | `0`-import `idris-llvm` Wasm64 (`entitlement_kernel.wasm`) | [verify.neuramance.com](https://verify.neuramance.com) |
 | **[AccessTag — Local ADA PDF & WCAG 2.2 Auditor](https://github.com/NeuramanceHQ/chrome-accesstag-auditor)** (`v1.0.0` `.zip`) | 100% local WCAG 2.2 AA page audit + ISO 14289-1 (PDF/UA) ADA Title II PDF inspector | `0`-import `idris-llvm` Wasm64 (`accesstag_kernel.wasm`) | [accesstag.neuramance.com](https://accesstag.neuramance.com) |
 | **[Local OpenAPI & MCP Security Inspector](https://github.com/NeuramanceHQ/chrome-mcp-openapi-inspector)** (`v1.0.0` `.zip`) | 100% local zero-login OpenAPI 3.x / Swagger 2.0 & MCP security auditor + live `tools/list` probe | `0`-import `idris-llvm` Wasm64 (`mcp_sec_kernel.wasm`) | [verify.neuramance.com](https://verify.neuramance.com) |
