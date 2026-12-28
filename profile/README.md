@@ -21,13 +21,15 @@ Deterministic compliance oracles, financial & market data APIs, freestanding 0-i
 | **[neuramance/tax-audit-verifier](https://app.primeintellect.ai/dashboard/environments/neuramance/tax-audit-verifier)** | `0.1.0` | Property tax assessment fairness & exact-cent appeal valuation (`tax_kernel.wasm`) |
 | **[neuramance/ada-wcag-pdf-verifier](https://app.primeintellect.ai/dashboard/environments/neuramance/ada-wcag-pdf-verifier)** | `0.1.0` | DOJ ADA Title II ISO 14289-1 (PDF/UA-1) & WCAG 2.2 AA accessibility policy (`accesstag_kernel.wasm`) |
 
-## Apify Store Pay-Per-Event APIs
+## Apify Store Pay-Per-Event APIs (5 Live Zero-Browser Actors · Pay-Per-Event + MCP)
 
-- **[Fast RAG Web-to-Markdown, Sitemap, GEO/AEO & WCAG Auditor API](https://apify.com/neuramance/us-gov-contracts-grants-mcp)** — Zero-browser URL-to-Markdown, sitemap crawl, GEO/AEO citation signals & WCAG 2.2 checks (`$0.0005/page`).
-- **[YouTube Transcript, Search & Channel Scraper API](https://apify.com/neuramance/prediction-markets-live-mcp)** — Zero-browser YouTube transcripts, native chapters, search, channel & playlist metadata (`$0.0008/video`).
-- **[Contact Details Scraper, Bulk Email Verifier & Tech-Stack API](https://apify.com/neuramance/domain-rdap-dns-whois-mcp)** — Zero-browser email/phone/social extraction, MX/SPF/DMARC verification, RDAP & tech-stack detection.
-- **[Career-Site Direct ATS Jobs API (5 ATS Boards, $1/1k)](https://apify.com/neuramance/us-county-property-tax-assessor-api)** — Direct career-site job postings across 114+ Greenhouse, Lever, Ashby, SmartRecruiters & Workable boards (`$0.001/job`).
-- **[Shopify & WooCommerce Catalog, Pricing & Store Lead Scraper](https://apify.com/neuramance/filingpulse-sec-finra)** — Zero-browser storefront catalog, variant pricing, inventory & contact lead extraction (`$0.50/1k` products).
+| Apify Store Actor | Capabilities & Formal Wasm64 Auditors | Transparent Pay-Per-Event Pricing |
+|---|---|---|
+| **[RAG Web-to-Markdown, GEO/WCAG & 5-Statute Compliance Auditor](https://apify.com/neuramance/us-gov-contracts-grants-mcp)** | Zero-browser LLM/RAG Markdown, GEO/AEO + WCAG 2.2 site audits, plus 5 formal `0`-import Idris 2 Wasm64 auditors (**IRS IRIS 1099**, **CMS-0057-F FHIR**, **OSHA ITA 300A**, **EU CRA SBOM**, **EU AI Act**) with SARIF 2.1.0 & SHA-256 receipts | `$0.25/1k` RAG pages · `$0.004/audit` statutory Wasm64 |
+| **[Contact Scraper, Email Verifier & Security/ADA Wasm64 API](https://apify.com/neuramance/domain-rdap-dns-whois-mcp)** | Zero-browser contact/email/social extraction, MX/SPF/DMARC/BIMI verification, RDAP/DNS intel, plus 3 formal `0`-import Idris 2 Wasm64 auditors (**Stripe Webhook Security**, **OpenAPI OWASP API Top 10**, **ADA WCAG 2.2 / ISO 14289-1 PDF/UA**) | `$1.00/1k` contact sites · `$0.50/1k` emails · `$0.004/audit` Wasm64 |
+| **[Shopify/WooCommerce Scraper + SEC EDGAR & FINRA Short Volume](https://apify.com/neuramance/filingpulse-sec-finra)** | Zero-browser Shopify & WooCommerce catalog, variant pricing, inventory & store lead extraction, plus live **SEC EDGAR 8-K/10-Q/10-K** filings, ticker dossiers & **FINRA Reg SHO** daily short volume | `$0.50/1k` products · `$1.50/1k` store leads · `$0.0005` SEC filing |
+| **[Polymarket & Kalshi Prediction Markets + YouTube Transcripts](https://apify.com/neuramance/prediction-markets-live-mcp)** | Live **Polymarket, Kalshi & Manifold** prediction-market odds, CLOB orderbook depth & cross-venue arbitrage divergence API/MCP, plus zero-browser YouTube transcripts, chapters, search & channel metadata | `$0.80/1k` YouTube transcripts · `$0.001` market snapshot · `$0.005` orderbook |
+| **[Direct ATS Jobs API & Cook County / NYC Property Tax Assessor](https://apify.com/neuramance/us-county-property-tax-assessor-api)** | Direct employer career-site jobs across 115+ **Greenhouse, Lever, Ashby, SmartRecruiters & Workable** boards (`25,000+` active roles), plus **Cook County IL PIN & NYC BBL** property tax assessor valuations & comparables | `$1.00/1k` direct ATS jobs · `$0.004/record` property tax assessor |
 
 ## Zero-Dependency GitHub Actions (11 Actions · Node 24 + 0-Import Wasm64)
 
