@@ -1,6 +1,10 @@
 # Neuramance
 
-Deterministic compliance oracles, financial & market data APIs, freestanding 0-import Wasm64 formal policy kernels (`idris-llvm`), Prime Intellect RLVR environments, zero-dependency CI gates, editor/browser/Obsidian plugins, and pay-per-event Apify Store APIs backed by live public government and direct-source feeds.
+Deterministic compliance oracles, financial & market data APIs, freestanding 0-import Wasm64 formal policy kernels (`idris-llvm`), Prime Intellect RLVR environments, zero-dependency CLI & CI gates, editor/browser/Obsidian plugins, and pay-per-event Apify Store APIs backed by live public government and direct-source feeds.
+
+## 1-Command Zero-Dep Compliance CLI (`npx` · 5 Bundled `0`-Import Wasm64 Kernels)
+
+- **[NeuramanceHQ/formal-compliance-cli](https://github.com/NeuramanceHQ/formal-compliance-cli)** (`v1.0.0`) — Run all 5 US/EU statutory compliance gates locally (`npx github:NeuramanceHQ/formal-compliance-cli audit .`) covering **IRS IRIS 1099**, **CMS-0057-F FHIR**, **OSHA ITA 300A/300/301**, **EU CRA Art. 14/SBOM/VEX**, and **EU AI Act Art. 5/Annex IV** with `0` npm deps, `0` Wasm imports, SARIF 2.1.0, and zero PII/TIN/PHI egress.
 
 ## Prime Intellect RLVR Environments (8 Live · 0-Import `idris-llvm` Wasm64 Oracles)
 
