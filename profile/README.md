@@ -6,10 +6,11 @@ Deterministic compliance oracles, financial & market data APIs, freestanding 0-i
 
 - **[NeuramanceHQ/formal-compliance-cli](https://github.com/NeuramanceHQ/formal-compliance-cli)** (`v1.0.0`) — Run all 5 US/EU statutory compliance gates locally (`npx github:NeuramanceHQ/formal-compliance-cli audit .`) covering **IRS IRIS 1099**, **CMS-0057-F FHIR**, **OSHA ITA 300A/300/301**, **EU CRA Art. 14/SBOM/VEX**, and **EU AI Act Art. 5/Annex IV** with `0` npm deps, `0` Wasm imports, SARIF 2.1.0, and zero PII/TIN/PHI egress.
 
-## Prime Intellect RLVR Environments (8 Live · 0-Import `idris-llvm` Wasm64 Oracles)
+## Prime Intellect RLVR Environments (9 Live · 0-Import `idris-llvm` Wasm64 Oracles)
 
 | Environment | Version | Domain & Formal Kernel |
 |---|---|---|
+| **[neuramance/idris-statutory-compliance-suite](https://app.primeintellect.ai/dashboard/environments/neuramance/idris-statutory-compliance-suite)** | `0.1.0` | Unified 3-statute US/EU compliance verifier: IRS IRIS 1099, CMS-0057-F FHIR & EU CRA (`iris1099`/`cms0057`/`eucra` Wasm64) |
 | **[neuramance/rust2idris-hashchain-ledger-verifier](https://app.primeintellect.ai/dashboard/environments/neuramance/rust2idris-hashchain-ledger-verifier)** | `0.1.0` | Real SHA-256 hash-chain, DSSE PAE & exact-cent double-entry ledger proofs (`hashchain_kernel.wasm`) |
 | **[neuramance/idris-accounting-conservation-verifier](https://app.primeintellect.ai/dashboard/environments/neuramance/idris-accounting-conservation-verifier)** | `0.1.0` | Exact-cent multi-leg equity & options accounting conservation proofs (`accounting_kernel.wasm`) |
 | **[neuramance/idris-stripe-entitlement-verifier](https://app.primeintellect.ai/dashboard/environments/neuramance/idris-stripe-entitlement-verifier)** | `0.1.0` | Fail-closed Stripe webhook admission, revocation & entitlement policy (`entitlement_kernel.wasm`) |
