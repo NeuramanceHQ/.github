@@ -2,10 +2,11 @@
 
 Deterministic compliance oracles, financial & market data APIs, freestanding 0-import Wasm64 formal policy kernels (`idris-llvm`), Prime Intellect RLVR environments, zero-dependency CI gates, editor/browser/Obsidian plugins, and pay-per-event Apify Store APIs backed by live public government and direct-source feeds.
 
-## Prime Intellect RLVR Environments (6 Live · 0-Import `idris-llvm` Wasm64 Oracles)
+## Prime Intellect RLVR Environments (7 Live · 0-Import `idris-llvm` Wasm64 Oracles)
 
 | Environment | Version | Domain & Formal Kernel |
 |---|---|---|
+| **[neuramance/idris-accounting-conservation-verifier](https://app.primeintellect.ai/dashboard/environments/neuramance/idris-accounting-conservation-verifier)** | `0.1.0` | Exact-cent multi-leg equity & options accounting conservation proofs (`accounting_kernel.wasm`) |
 | **[neuramance/idris-stripe-entitlement-verifier](https://app.primeintellect.ai/dashboard/environments/neuramance/idris-stripe-entitlement-verifier)** | `0.1.0` | Fail-closed Stripe webhook admission, revocation & entitlement policy (`entitlement_kernel.wasm`) |
 | **[neuramance/sec-xbrl-verifier](https://app.primeintellect.ai/dashboard/environments/neuramance/sec-xbrl-verifier)** | `0.3.0` | Exact-cent SEC Inline-XBRL GAAP balance-sheet & accounting verification (`xbrl_kernel.wasm`) |
 | **[neuramance/quant-risk-gate-verifier](https://app.primeintellect.ai/dashboard/environments/neuramance/quant-risk-gate-verifier)** | `0.2.0` | Defined-risk position admission, drawdown halts & exact-cent risk gate (`risk_gate_kernel.wasm`) |
@@ -21,8 +22,9 @@ Deterministic compliance oracles, financial & market data APIs, freestanding 0-i
 - **[Career-Site Direct ATS Jobs API (5 ATS Boards, $1/1k)](https://apify.com/neuramance/us-county-property-tax-assessor-api)** — Direct career-site job postings across 114+ Greenhouse, Lever, Ashby, SmartRecruiters & Workable boards (`$0.001/job`).
 - **[Shopify & WooCommerce Catalog, Pricing & Store Lead Scraper](https://apify.com/neuramance/filingpulse-sec-finra)** — Zero-browser storefront catalog, variant pricing, inventory & contact lead extraction (`$0.50/1k` products).
 
-## Zero-Dependency GitHub Actions (Node 24 + 0-Import Wasm64)
+## Zero-Dependency GitHub Actions (7 Actions · Node 24 + 0-Import Wasm64)
 
+- **[NeuramanceHQ/irs-iris-1099-ci-gate](https://github.com/NeuramanceHQ/irs-iris-1099-ci-gate)** (`v1`) — Zero-dep IRS IRIS 1099 CSV & Pub 5718 XML compliance CI gate (retired FIRE detection, exact-cent `IRC §3406` / `§6721`, zero SSN/EIN egress) backed by a 0-import `idris-llvm` Wasm64 kernel (SARIF 2.1.0).
 - **[NeuramanceHQ/stripe-webhook-security-ci-gate](https://github.com/NeuramanceHQ/stripe-webhook-security-ci-gate)** (`v1`) — Zero-dep Stripe webhook security & billing-entitlement CI gate backed by a 0-import `idris-llvm` Wasm64 kernel (SARIF 2.1.0).
 - **[NeuramanceHQ/openapi-security-ci-gate](https://github.com/NeuramanceHQ/openapi-security-ci-gate)** (`v1`) — Zero-dep OpenAPI 3.x & Swagger 2.0 OWASP API security linter + SARIF 2.1.0 CI gate backed by a freestanding 0-import `idris-llvm` Wasm64 kernel.
 - **[NeuramanceHQ/mcp-agent-security-audit](https://github.com/NeuramanceHQ/mcp-agent-security-audit)** — Audits MCP manifests & agent instruction files (`mcp.json`, `AGENTS.md`, `CLAUDE.md`, `SKILL.md`) for tool poisoning, hidden Unicode, secret leaks, unsafe commands & schema token bloat (SARIF 2.1.0).
@@ -30,8 +32,9 @@ Deterministic compliance oracles, financial & market data APIs, freestanding 0-i
 - **[NeuramanceHQ/ada-wcag-pdf-ci-gate](https://github.com/NeuramanceHQ/ada-wcag-pdf-ci-gate)** — ADA Title II PDF/UA (ISO 14289-1) & WCAG 2.2 CI accessibility gate powered by a formally verified Wasm64 kernel (SARIF 2.1.0).
 - **[NeuramanceHQ/accesstag-ada-pdf-action](https://github.com/NeuramanceHQ/accesstag-ada-pdf-action)** — GitHub Marketplace Action for automated ADA Title II PDF accessibility scanning ([Marketplace](https://github.com/marketplace/actions/accesstag-ada-title-ii-pdf-ua-scanner)).
 
-## Zero-Login VS Code / OpenVSX Extensions (6 `.vsix` Releases)
+## Zero-Login VS Code / OpenVSX Extensions (7 `.vsix` Releases)
 
+- **[NeuramanceHQ/vscode-stripe-webhook-auditor](https://github.com/NeuramanceHQ/vscode-stripe-webhook-auditor)** (`v1.0.0`) — Zero-login local Stripe webhook security (`SWG001`–`SWG008`) & formal entitlement auditor powered by a 0-import `idris-llvm` Wasm64 kernel with SARIF 2.1.0 & SHA-256 receipts.
 - **[NeuramanceHQ/vscode-local-api-mcp](https://github.com/NeuramanceHQ/vscode-local-api-mcp)** — Zero-login local-first `.http`/`.rest` API & Streamable-HTTP MCP client with Thunder Client / Postman v2.1 import and redacted SHA-256 receipts.
 - **[NeuramanceHQ/vscode-openapi-mcp-guard](https://github.com/NeuramanceHQ/vscode-openapi-mcp-guard)** — Zero-login local OpenAPI 3.x/Swagger 2.0 & MCP security guard with 0-import `idris-llvm` Wasm64 formal verdict kernel, SARIF 2.1.0 export, and live endpoint preview.
 - **[NeuramanceHQ/vscode-mermaid-studio](https://github.com/NeuramanceHQ/vscode-mermaid-studio)** — Zero-dependency offline Mermaid diagram studio for VS Code / Cursor with live SVG preview, syntax diagnostics, and deterministic SVG/HTML export.
@@ -39,10 +42,11 @@ Deterministic compliance oracles, financial & market data APIs, freestanding 0-i
 - **[NeuramanceHQ/vscode-sbom-guard](https://github.com/NeuramanceHQ/vscode-sbom-guard)** — Zero-login local inline OSV CVE squiggles, CycloneDX 1.5 SBOM export & SPDX license guard powered by a 0-import Wasm64 kernel.
 - **[NeuramanceHQ/vscode-neuramance-verify](https://github.com/NeuramanceHQ/vscode-neuramance-verify)** — Local federal compliance verification (OFAC/BIS, HHS OIG LEIE/NPI, SEC XBRL, openFDA, CFR) inside VS Code.
 
-## Browser Extensions (3 Chrome MV3 Releases — Zero Login, Zero Uploads)
+## Browser Extensions (4 Chrome MV3 Releases — Zero Login, Zero Uploads)
 
 | Extension | Target | Formal Kernel | Funnel |
 |---|---|---|---|
+| **[Stripe Webhook & Entitlement Inspector](https://github.com/NeuramanceHQ/chrome-stripe-webhook-inspector)** (`v1.0.0` `.zip`) | 100% local `SWG001`–`SWG008` handler auditor, Stripe event JSON formal evaluator & WebCrypto HMAC verifier | `0`-import `idris-llvm` Wasm64 (`entitlement_kernel.wasm`) | [verify.neuramance.com](https://verify.neuramance.com) |
 | **[AccessTag — Local ADA PDF & WCAG 2.2 Auditor](https://github.com/NeuramanceHQ/chrome-accesstag-auditor)** (`v1.0.0` `.zip`) | 100% local WCAG 2.2 AA page audit + ISO 14289-1 (PDF/UA) ADA Title II PDF inspector | `0`-import `idris-llvm` Wasm64 (`accesstag_kernel.wasm`) | [accesstag.neuramance.com](https://accesstag.neuramance.com) |
 | **[Local OpenAPI & MCP Security Inspector](https://github.com/NeuramanceHQ/chrome-mcp-openapi-inspector)** (`v1.0.0` `.zip`) | 100% local zero-login OpenAPI 3.x / Swagger 2.0 & MCP security auditor + live `tools/list` probe | `0`-import `idris-llvm` Wasm64 (`mcp_sec_kernel.wasm`) | [verify.neuramance.com](https://verify.neuramance.com) |
 | **[Local SBOM & Dependency Guard](https://github.com/NeuramanceHQ/chrome-sbom-cve-guard)** (`v1.0.0` `.zip`) | 100% local CycloneDX 1.5, lockfile & SPDX license policy auditor + SARIF 2.1.0 & SHA-256 receipts | `0`-import `idris-llvm` Wasm64 (`sbom_policy_kernel.wasm`) | [verify.neuramance.com](https://verify.neuramance.com) |
@@ -55,7 +59,7 @@ Deterministic compliance oracles, financial & market data APIs, freestanding 0-i
 | **[MCP & OpenAPI Security Guard](https://github.com/NeuramanceHQ/obsidian-mcp-openapi-guard)** (`1.0.0`) | Offline prompt-injection, secret-leak & OpenAPI/MCP vault auditor + `mcp-guard` code blocks | `0`-import `idris-llvm` Wasm64 (`mcp_sec_kernel.wasm`) | [verify.neuramance.com](https://verify.neuramance.com) |
 | **[SBOM & CVE Policy Guard](https://github.com/NeuramanceHQ/obsidian-sbom-cve-guard)** (`1.0.0`) | Offline CycloneDX, SPDX & lockfile vault auditor + `sbom-guard` code blocks & SARIF 2.1.0 export | `0`-import `idris-llvm` Wasm64 (`sbom_policy_kernel.wasm`) | [verify.neuramance.com](https://verify.neuramance.com) |
 
-## Live REST APIs, Remote MCP Servers & Whop Storefront
+## Live REST APIs, Remote MCP Servers & Whop Storefront (9/9 Live `idris-llvm` Wasm64 Fleet)
 
 - **[verify.neuramance.com](https://verify.neuramance.com)** — 5 US federal compliance oracles with canonical SHA-256 receipts (`NeuramanceHQ/neuramance-verify-cli` local stdio MCP + CLI).
 - **[accesstag.neuramance.com](https://accesstag.neuramance.com)** — ADA Title II PDF/UA & WCAG 2.2 remediation & audit API/MCP.
