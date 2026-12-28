@@ -2,6 +2,10 @@
 
 Deterministic compliance oracles, financial & market data APIs, freestanding 0-import Wasm64 formal policy kernels (`idris-llvm`), Prime Intellect RLVR environments, zero-dependency CLI & CI gates, editor/browser/Obsidian plugins, and pay-per-event Apify Store APIs backed by live public government and direct-source feeds.
 
+## Live Interactive 7-Kernel `0`-Import Wasm64 Playground (GitHub Pages)
+
+- **[7-Kernel `0`-Import Idris 2 Wasm64 Compliance Playground](https://neuramancehq.github.io/formal-compliance-cli/)** — Run all 7 freestanding `%default total` Wasm64 policy & accounting kernels (`verify`, `entitlement`, `iris1099`, `cms0057`, `osha_ita`, `eucra`, `euaiact`) directly in your browser with `0` Wasm imports, `0` data egress, `14/14` editable compliant/adversarial proofs, and a live 7,000-call zero-memory-growth benchmark.
+
 ## 1-Command Zero-Dep Compliance CLI (`npx` · 5 Bundled `0`-Import Wasm64 Kernels)
 
 - **[NeuramanceHQ/formal-compliance-cli](https://github.com/NeuramanceHQ/formal-compliance-cli)** (`v1.0.0`) — Run all 5 US/EU statutory compliance gates locally (`npx github:NeuramanceHQ/formal-compliance-cli audit .`) covering **IRS IRIS 1099**, **CMS-0057-F FHIR**, **OSHA ITA 300A/300/301**, **EU CRA Art. 14/SBOM/VEX**, and **EU AI Act Art. 5/Annex IV** with `0` npm deps, `0` Wasm imports, SARIF 2.1.0, and zero PII/TIN/PHI egress.
