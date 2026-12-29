@@ -88,11 +88,11 @@ Deterministic compliance oracles, financial & market data APIs, freestanding 0-i
 
 - **[verify.neuramance.com](https://verify.neuramance.com)** — 5 US federal compliance oracles with canonical SHA-256 receipts (`NeuramanceHQ/neuramance-verify-cli` local stdio MCP + CLI).
 - **[accesstag.neuramance.com](https://accesstag.neuramance.com)** — ADA Title II PDF/UA & WCAG 2.2 remediation & audit API/MCP.
-- **[filingpulse.neuramance.com](https://filingpulse.neuramance.com)** — Live SEC EDGAR, Inline-XBRL & FINRA short-volume terminal & MCP.
-- **[insidertape.neuramance.com](https://insidertape.neuramance.com)** — Live SEC Form 4 cluster buys & 13D/13G filings terminal & MCP.
-- **[edgetape.neuramance.com](https://edgetape.neuramance.com)** — Live Kalshi & Polymarket catalyst terminal, `/api/structural` read-only yield & arb rails (Dual-DCM LIP, US CFTC Coinbase CDE perps carry, 1c tick-floor certainty bonds, Tier-1 DeFi NAV frontier, SEC EDGAR `SC TO-I` odd-lot tenders), 5 live 0-import Wasm64 kernels (`/.well-known/kernels/*.wasm`), & 5-tool remote MCP.
+- **[filingpulse.neuramance.com](https://filingpulse.neuramance.com)** — Live SEC EDGAR 8-K, Inline-XBRL & FINRA short-volume terminal & MCP · [$0 Free Pass](https://filingpulse.neuramance.com/go/free) · [7-Day Free Trial ($0 today)](https://filingpulse.neuramance.com/go/trial)
+- **[insidertape.neuramance.com](https://insidertape.neuramance.com)** — Live SEC Form 4 insider cluster-buy & 13D/13G whale terminal & MCP · [$0 Free Pass](https://insidertape.neuramance.com/go/free) · [7-Day Free Trial ($0 today)](https://insidertape.neuramance.com/go/trial)
+- **[edgetape.neuramance.com](https://edgetape.neuramance.com)** — Live Kalshi LIP, Polymarket CLOB depth & SEC catalyst terminal, `/api/structural` read-only yield & arb rails, 8 formal 0-import Wasm64 kernels, & remote MCP · [$0 Free Pass](https://edgetape.neuramance.com/go/free) · [7-Day Free Trial ($0 today)](https://edgetape.neuramance.com/go/trial)
 - **[directats.neuramance.com](https://directats.neuramance.com)** — Direct-hire career-site tech jobs feed & MCP.
 - **[taxpacket.neuramance.com](https://taxpacket.neuramance.com)** · **[erate.neuramance.com](https://erate.neuramance.com)** · **[buildoutpulse.neuramance.com](https://buildoutpulse.neuramance.com)**
-- **[Whop Storefront (50% Recurring Affiliate Program)](https://whop.com/neuramance/)**
+- **[Whop Storefront ($0 Free Pass · 7-Day Free Trials · 50% Recurring Affiliates)](https://whop.com/neuramance/)** · **[Claim $0 Free Trading & SEC Scanner Pass](https://whop.com/checkout/plan_HQ1oq4wOs8yhe)**
 
 *Informational software and deterministic data tooling only; not legal, compliance, tax, or investment advice.*
