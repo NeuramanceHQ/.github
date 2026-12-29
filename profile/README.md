@@ -93,6 +93,7 @@ Deterministic compliance oracles, financial & market data APIs, freestanding 0-i
 - **[edgetape.neuramance.com](https://edgetape.neuramance.com)** — Live Kalshi LIP, Polymarket CLOB depth & SEC catalyst terminal, `/api/structural` read-only yield & arb rails, 8 formal 0-import Wasm64 kernels, & remote MCP · [$0 Free Pass](https://edgetape.neuramance.com/go/free) · [7-Day Free Trial ($0 today)](https://edgetape.neuramance.com/go/trial)
 - **[directats.neuramance.com](https://directats.neuramance.com)** — Direct-hire career-site tech jobs feed & MCP.
 - **[taxpacket.neuramance.com](https://taxpacket.neuramance.com)** · **[erate.neuramance.com](https://erate.neuramance.com)** · **[buildoutpulse.neuramance.com](https://buildoutpulse.neuramance.com)**
-- **[Whop Storefront ($0 Free Pass · 7-Day Free Trials · 50% Recurring Affiliates)](https://whop.com/neuramance/)** · **[Claim $0 Free Trading & SEC Scanner Pass](https://whop.com/checkout/plan_HQ1oq4wOs8yhe)**
+- **[9-in-1 Unified All-Access 30-Day Pass ($19 One-Time, Zero Auto-Renewal — 1 Key Unlocks All 9 Live APIs & MCP Servers)](https://verify.neuramance.com/go/all-access)**
+- **[Whop Storefront ($0 Free Pass · $19 9-in-1 All-Access Pass · 50% Affiliates)](https://whop.com/neuramance/)** · **[Claim $0 Free Pass](https://edgetape.neuramance.com/go/free)**
 
 *Informational software and deterministic data tooling only; not legal, compliance, tax, or investment advice.*
