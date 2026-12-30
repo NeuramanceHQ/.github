@@ -8,11 +8,11 @@ All Free Core editor extensions run 100% locally with zero login and zero nagwar
 
 - **[$19 30-Day All-Access Pass (Stripe — One-Time, Zero Auto-Renewal)](https://verify.neuramance.com/go/pass)**
 - **[$19 30-Day All-Access Pass (Whop — One-Time, 50% Affiliates)](https://verify.neuramance.com/go/all-access)**
-- **[$49/mo Pro Plan (Stripe — All 12 Extensions + 9 APIs/MCP)](https://verify.neuramance.com/go/pro)**
+- **[$49/mo Pro Plan (Stripe — All 14 Extensions + 9 APIs/MCP)](https://verify.neuramance.com/go/pro)**
 - **[$199/mo Team Plan (Stripe — Team Seats & CI/CD Workflows)](https://verify.neuramance.com/go/team)**
 - **[Live Browser 7-Kernel `0`-Import Wasm64 Playground (Free, Zero Login)](https://neuramancehq.github.io/formal-compliance-cli/)** · **[Whop Storefront](https://whop.com/neuramance/)**
 
-## Live OpenVSX Extensions (12 Live · `0` Telemetry · `0` npm Deps · `0`-Import `idris-llvm 0f9835ed` Wasm64)
+## Live OpenVSX Extensions (14 Live · `0` Telemetry · `0` npm Deps · `0`-Import `idris-llvm 0f9835ed` Wasm64)
 
 Works in **VS Code, Cursor, Windsurf, and VSCodium** via [OpenVSX](https://open-vsx.org/namespace/neuramance) or direct GitHub `.vsix` releases. Every extension bundles a freestanding `0`-import `%default total` Idris 2 Wasm64 domain kernel plus offline `entitlement_kernel.wasm` verification.
 
@@ -30,16 +30,18 @@ Works in **VS Code, Cursor, Windsurf, and VSCodium** via [OpenVSX](https://open-
 | **Log, NDJSON & ANSI Guard** | `1.0.0` | Offline `.log`/`.jsonl`/`.ndjson` analyzer with ANSI cleanup, p50/p95/p99 latency-tail SLO & secret/PII checks | Batch multi-log incident triage, redacted export, SARIF & SLO audit report | [OpenVSX](https://open-vsx.org/extension/neuramance/neuramance-log-ndjson-guard) · [GitHub](https://github.com/NeuramanceHQ/vscode-log-ndjson-guard) |
 | **Docker & Compose CIS Guard** | `1.0.0` | Offline `Dockerfile`, `Containerfile` & `docker-compose*.yml` CIS-Benchmark linter (`DCG001`–`DCG016`) | Multi-service workspace CIS audit, SARIF 2.1.0, signed certificate & CI gate | [OpenVSX](https://open-vsx.org/extension/neuramance/neuramance-docker-compose-guard) · [GitHub](https://github.com/NeuramanceHQ/vscode-docker-compose-guard) |
 | **SQL Migration Guard** | `1.0.0` | Offline PostgreSQL/MySQL/SQLite zero-downtime DDL & lock-risk linter (`SQLMIG-001`–`014`) + Quick-Fixes | Multi-file migration dir audit, SARIF 2.1.0, DBA release signoff & CI gate | [OpenVSX](https://open-vsx.org/extension/neuramance/neuramance-sql-migration-guard) · [GitHub](https://github.com/NeuramanceHQ/vscode-sql-migration-guard) |
+| **Regex ReDoS Guard** | `1.0.1` | Offline ReDoS-proof Thompson-NFA regex tester, CWE-1333 star-height/backtracking verifier & multi-language static guard | Multi-file workspace ReDoS audit, SARIF 2.1.0, Markdown security report & CI gate | [OpenVSX](https://open-vsx.org/extension/neuramance/neuramance-regex-redos-guard) · [GitHub](https://github.com/NeuramanceHQ/vscode-regex-redos-guard) |
+| **JSON, YAML, TOML & `.env` Guard** | `1.0.0` | Offline JSON/JSONC/YAML/TOML/`.env` linter for Norway-problem coercion, anchor bombs, duplicate keys & secret leaks | Multi-env semantic config diff, workspace audit, SARIF 2.1.0 & CI gate | [OpenVSX](https://open-vsx.org/extension/neuramance/neuramance-json-yaml-guard) · [GitHub](https://github.com/NeuramanceHQ/vscode-json-yaml-guard) |
 
 ## Live Apify Store Pay-Per-Event APIs (5 Live Zero-Browser Actors · `PAY_PER_EVENT` + MCP)
 
 | Apify Store Actor | Capabilities | Transparent Pay-Per-Event Pricing |
 |---|---|---|
-| **[YouTube Transcript, Search & Channel Scraper](https://apify.com/neuramance/prediction-markets-live-mcp)** | Clean timestamped YouTube transcripts, video search, channel & playlist metadata with deterministic SHA-256 receipts (`256 MB` RAM) | `$0.80/1k` search/transcript items (`$0.0008/event`) |
-| **[Website Content Crawler — LLM Markdown, RAG & GEO-SEO Audit](https://apify.com/neuramance/us-gov-contracts-grants-mcp)** | Zero-browser HTTP crawler converting pages to clean LLM Markdown, token-budgeted RAG chunks, JSON-LD metadata & robots.txt AI-bot policy audits | `$0.25/1k` RAG pages · `$0.004/audit` GEO-SEO |
-| **[Contact Details Scraper, Bulk Email Verifier & Tech Stack (MCP)](https://apify.com/neuramance/domain-rdap-dns-whois-mcp)** | Contact/email/tech-stack extraction, MX/SPF/DMARC verification, RDAP/DNS intel & `0`-import `idris-llvm` Wasm64 deterministic contact policy kernel | `$0.80/1k` websites · `$0.40/1k` verified emails |
-| **[Direct-Hire ATS Tech Jobs Scraper (Greenhouse, Lever/Ashby)](https://apify.com/neuramance/us-county-property-tax-assessor-api)** | Zero-browser scraper for public Greenhouse, Lever & Ashby career boards returning normalized direct-hire roles with structured compensation & location fields | `$1.00/1k` direct-hire job records |
-| **[Shopify & WooCommerce Catalog, Pricing & Store Lead Scraper](https://apify.com/neuramance/filingpulse-sec-finra)** | Zero-browser Shopify & WooCommerce JSON catalog, variant pricing, inventory availability, sitemap URLs & store profile lead extraction | `$0.50/1k` products · `$1.50/1k` store profiles |
+| **[YouTube Transcript, Search & Channel Scraper ($0.80/1k)](https://apify.com/neuramance/prediction-markets-live-mcp)** | Clean timestamped YouTube transcripts, video search, channel & playlist metadata with deterministic SHA-256 receipts (`256 MB` RAM) | `$0.80/1k` transcripts · `$0.40/1k` search/channel items |
+| **[Shopify & WooCommerce Scraper — Catalog, Prices & Store Leads](https://apify.com/neuramance/filingpulse-sec-finra)** | Zero-browser Shopify & WooCommerce JSON catalog, variant pricing, inventory availability, sitemap URLs & store profile lead extraction (`35+` apps) | `$0.50/1k` products · `$1.50/1k` store profiles · `$0.20/1k` sitemaps |
+| **[Contact Details Scraper, Bulk Email Verifier & Tech Stack (MCP)](https://apify.com/neuramance/domain-rdap-dns-whois-mcp)** | Contact/email/phone/tech-stack extraction, live MX/SPF/DMARC verification & `0`-import `idris-llvm` Wasm64 deterministic contact policy kernel | `$0.80/1k` websites · `$0.40/1k` verified emails |
+| **[Website Content Crawler — LLM Markdown, RAG & GEO-SEO Audit](https://apify.com/neuramance/us-gov-contracts-grants-mcp)** | Zero-browser HTTP crawler converting pages to clean LLM Markdown, token-budgeted RAG chunks, JSON-LD metadata & `robots.txt`/`llms.txt` AI-bot audits | `$1.50/1k` Markdown/RAG pages · `$2.50/1k` GEO-SEO audits |
+| **[Direct-Hire ATS Tech Jobs Scraper (Greenhouse, Lever, Ashby)](https://apify.com/neuramance/us-county-property-tax-assessor-api)** | Zero-browser scraper for public Greenhouse, Lever & Ashby career boards returning normalized direct-hire roles with structured compensation & tech-stack fields | `$0.50/1k` direct-hire job records (`$0.001`/board) |
 
 ## Live REST APIs & Remote MCP Servers (9/9 Live `*.neuramance.com` Fleet)
 
@@ -57,8 +59,9 @@ Every service exposes live HTTP JSON endpoints plus Streamable-HTTP MCP at `/mcp
 | **E-Rate** | FCC 47 CFR § 54.503 E-Rate competitive bidding, Form 470 & USAC filing compliance feed | [erate.neuramance.com](https://erate.neuramance.com) · `/mcp` |
 | **BuildoutPulse** | Commercial construction permits, municipal filings & infrastructure buildout tracker | [buildoutpulse.neuramance.com](https://buildoutpulse.neuramance.com) · `/mcp` |
 
-## 1-Command Zero-Dep Compliance CLI & Statutory GitHub Actions
+## Formally Verified Agent Memory, Zero-Dep Compliance CLI & Statutory GitHub Actions
 
+- **[NeuramanceHQ/verimem-contextcon](https://github.com/NeuramanceHQ/verimem-contextcon)** (**VeriMem**) — Formally verified (`%default total` Idris 2 `0`-import Wasm64 + `libc`-only native worker + Rust `#![forbid(unsafe_code)]`) persistent multi-agent memory & token-budget compiler for Meko Context Engine & YugabyteDB YSQL / PostgreSQL (`99.17%` token reduction, `166 us` p50 retrieval+proof, `36/36` citation grounding across 12 measured 3-agent incident benchmarks).
 - **[NeuramanceHQ/formal-compliance-cli](https://github.com/NeuramanceHQ/formal-compliance-cli)** (`v1.0.0`) — Run 5 US/EU statutory compliance gates locally (`npx github:NeuramanceHQ/formal-compliance-cli audit .`) covering **IRS IRIS 1099**, **CMS-0057-F FHIR**, **OSHA ITA 300A/300/301**, **EU CRA Art. 14/SBOM/VEX**, and **EU AI Act Art. 5/Annex IV** with `0` npm deps, `0` Wasm imports, SARIF 2.1.0, and zero PII/TIN/PHI egress.
 - **Zero-Dep GitHub Actions (Node 24 + `0`-Import Wasm64):** [eu-ai-act-annex4-ci-gate](https://github.com/NeuramanceHQ/eu-ai-act-annex4-ci-gate) · [eu-cra-vuln-sbom-ci-gate](https://github.com/NeuramanceHQ/eu-cra-vuln-sbom-ci-gate) · [osha-ita-300a-pii-ci-gate](https://github.com/NeuramanceHQ/osha-ita-300a-pii-ci-gate) · [cms-0057-f-fhir-ci-gate](https://github.com/NeuramanceHQ/cms-0057-f-fhir-ci-gate) · [irs-iris-1099-ci-gate](https://github.com/NeuramanceHQ/irs-iris-1099-ci-gate) · [stripe-webhook-security-ci-gate](https://github.com/NeuramanceHQ/stripe-webhook-security-ci-gate) · [openapi-security-ci-gate](https://github.com/NeuramanceHQ/openapi-security-ci-gate) · [mcp-agent-security-audit](https://github.com/NeuramanceHQ/mcp-agent-security-audit) · [sbom-cve-policy-action](https://github.com/NeuramanceHQ/sbom-cve-policy-action) · [ada-wcag-pdf-ci-gate](https://github.com/NeuramanceHQ/ada-wcag-pdf-ci-gate) · [accesstag-ada-pdf-action](https://github.com/NeuramanceHQ/accesstag-ada-pdf-action).
 
