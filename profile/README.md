@@ -8,11 +8,11 @@ All Free Core editor extensions run 100% locally with zero login and zero nagwar
 
 - **[$19 30-Day All-Access Pass (Stripe — One-Time, Zero Auto-Renewal)](https://verify.neuramance.com/go/pass)**
 - **[$19 30-Day All-Access Pass (Whop — One-Time, 50% Affiliates)](https://verify.neuramance.com/go/all-access)**
-- **[$49/mo Pro Plan (Stripe — All 11 Extensions + 9 APIs/MCP)](https://verify.neuramance.com/go/pro)**
+- **[$49/mo Pro Plan (Stripe — All 12 Extensions + 9 APIs/MCP)](https://verify.neuramance.com/go/pro)**
 - **[$199/mo Team Plan (Stripe — Team Seats & CI/CD Workflows)](https://verify.neuramance.com/go/team)**
 - **[Live Browser 7-Kernel `0`-Import Wasm64 Playground (Free, Zero Login)](https://neuramancehq.github.io/formal-compliance-cli/)** · **[Whop Storefront](https://whop.com/neuramance/)**
 
-## Live OpenVSX Extensions (11 Live · `0` Telemetry · `0` npm Deps · `0`-Import `idris-llvm 0f9835ed` Wasm64)
+## Live OpenVSX Extensions (12 Live · `0` Telemetry · `0` npm Deps · `0`-Import `idris-llvm 0f9835ed` Wasm64)
 
 Works in **VS Code, Cursor, Windsurf, and VSCodium** via [OpenVSX](https://open-vsx.org/namespace/neuramance) or direct GitHub `.vsix` releases. Every extension bundles a freestanding `0`-import `%default total` Idris 2 Wasm64 domain kernel plus offline `entitlement_kernel.wasm` verification.
 
@@ -29,6 +29,7 @@ Works in **VS Code, Cursor, Windsurf, and VSCodium** via [OpenVSX](https://open-
 | **Cert, JWT, Keystore & Secret Guard** | `1.0.0` | Offline X.509/PEM/DER, JWT header/claim audit, JKS/PKCS12, `.env` & K8s TLS Secret inspector | Batch workspace/K8s cert-expiry & secret audit, SARIF 2.1.0 & Markdown report | [OpenVSX](https://open-vsx.org/extension/neuramance/neuramance-cert-jwt-guard) · [GitHub](https://github.com/NeuramanceHQ/vscode-cert-jwt-guard) |
 | **Log, NDJSON & ANSI Guard** | `1.0.0` | Offline `.log`/`.jsonl`/`.ndjson` analyzer with ANSI cleanup, p50/p95/p99 latency-tail SLO & secret/PII checks | Batch multi-log incident triage, redacted export, SARIF & SLO audit report | [OpenVSX](https://open-vsx.org/extension/neuramance/neuramance-log-ndjson-guard) · [GitHub](https://github.com/NeuramanceHQ/vscode-log-ndjson-guard) |
 | **Docker & Compose CIS Guard** | `1.0.0` | Offline `Dockerfile`, `Containerfile` & `docker-compose*.yml` CIS-Benchmark linter (`DCG001`–`DCG016`) | Multi-service workspace CIS audit, SARIF 2.1.0, signed certificate & CI gate | [OpenVSX](https://open-vsx.org/extension/neuramance/neuramance-docker-compose-guard) · [GitHub](https://github.com/NeuramanceHQ/vscode-docker-compose-guard) |
+| **SQL Migration Guard** | `1.0.0` | Offline PostgreSQL/MySQL/SQLite zero-downtime DDL & lock-risk linter (`SQLMIG-001`–`014`) + Quick-Fixes | Multi-file migration dir audit, SARIF 2.1.0, DBA release signoff & CI gate | [OpenVSX](https://open-vsx.org/extension/neuramance/neuramance-sql-migration-guard) · [GitHub](https://github.com/NeuramanceHQ/vscode-sql-migration-guard) |
 
 ## Live Apify Store Pay-Per-Event APIs (5 Live Zero-Browser Actors · `PAY_PER_EVENT` + MCP)
 
